@@ -4,8 +4,8 @@
   "build_number": 16,
   "functions": {
     "function1": false,
-    "function2": true,
-    "function3": true,
+    "function2": false,
+    "function3": false,
     "function4": false,
     "function5": false,
     "function6": false,
