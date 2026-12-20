@@ -3,7 +3,7 @@
   "version": "1.1.4",
   "build_number": 16,
   "functions": {
-    "function1": true,
+    "function1": false,
     "function2": true,
     "function3": true,
     "function4": false,
@@ -28,7 +28,23 @@
     "function1": "HS PEITO ANTENA",
     "function2": "Holograma Arma",
     "function3": "Holograma Personagem",
-    "function4": "Função 4"
+    "function4": "Função 4",
+    "function5": "Função 5",
+    "function6": "Função 6",
+    "function7": "Função 7",
+    "function8": "Função 8",
+    "function9": "Função 9",
+    "function10": "Função 10",
+    "function11": "Função 11",
+    "function12": "Função 12",
+    "function13": "Função 13",
+    "function14": "Função 14",
+    "function15": "Função 15",
+    "function16": "Função 16",
+    "function17": "Função 17",
+    "function18": "Função 18",
+    "function19": "Função 19",
+    "function20": "Função 20"
   },
   "function_package_urls": {
     "function1": "https://github.com/guimodtv/snoopy-obb-updates/releases/latest/download/HSPEITOSNOOPYOBB.3105",
