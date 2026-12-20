@@ -1,16 +1,57 @@
 {
   "schema_version": 1,
-  "version": "1.1.3",
-  "build_number": 12,
+  "version": "1.1.4",
+  "build_number": 14,
   "functions": {
     "function1": true,
-    "function2": false,
-    "function3": false,
-    "function4": false
+    "function2": true,
+    "function3": true,
+    "function4": true,
+    "function5": false,
+    "function6": false,
+    "function7": false,
+    "function8": false,
+    "function9": false,
+    "function10": false,
+    "function11": false,
+    "function12": false,
+    "function13": false,
+    "function14": false,
+    "function15": false,
+    "function16": false,
+    "function17": false,
+    "function18": false,
+    "function19": false,
+    "function20": false
+  },
+  "function_display_names": {
+    "function1": "HS PEITO ANTENA",
+    "function2": "Holograma Arma",
+    "function3": "Holograma Personagem",
+    "function4": "Função 4"
   },
   "function_package_urls": {
-    "function1": "https://github.com/guimodtv/snoopy-obb-updates/releases/latest/download/HSPEITOSNOOPYOBB.3105"
+    "function1": "https://github.com/guimodtv/snoopy-obb-updates/releases/latest/download/HSPEITOSNOOPYOBB.3105",
+    "function2": "https://github.com/guimodtv/snoopy-obb-updates/releases/latest/download/HOLOGRAMAARMA.3105",
+    "function3": "https://github.com/guimodtv/snoopy-obb-updates/releases/latest/download/HOLOGRAMAPERSONAGEM.3105",
+    "function4": "https://github.com/guimodtv/snoopy-obb-updates/releases/latest/download/SNOOPY-FUNCTION-04.3105",
+    "function5": "https://github.com/guimodtv/snoopy-obb-updates/releases/latest/download/SNOOPY-FUNCTION-05.3105",
+    "function6": "https://github.com/guimodtv/snoopy-obb-updates/releases/latest/download/SNOOPY-FUNCTION-06.3105",
+    "function7": "https://github.com/guimodtv/snoopy-obb-updates/releases/latest/download/SNOOPY-FUNCTION-07.3105",
+    "function8": "https://github.com/guimodtv/snoopy-obb-updates/releases/latest/download/SNOOPY-FUNCTION-08.3105",
+    "function9": "https://github.com/guimodtv/snoopy-obb-updates/releases/latest/download/SNOOPY-FUNCTION-09.3105",
+    "function10": "https://github.com/guimodtv/snoopy-obb-updates/releases/latest/download/SNOOPY-FUNCTION-10.3105",
+    "function11": "https://github.com/guimodtv/snoopy-obb-updates/releases/latest/download/SNOOPY-FUNCTION-11.3105",
+    "function12": "https://github.com/guimodtv/snoopy-obb-updates/releases/latest/download/SNOOPY-FUNCTION-12.3105",
+    "function13": "https://github.com/guimodtv/snoopy-obb-updates/releases/latest/download/SNOOPY-FUNCTION-13.3105",
+    "function14": "https://github.com/guimodtv/snoopy-obb-updates/releases/latest/download/SNOOPY-FUNCTION-14.3105",
+    "function15": "https://github.com/guimodtv/snoopy-obb-updates/releases/latest/download/SNOOPY-FUNCTION-15.3105",
+    "function16": "https://github.com/guimodtv/snoopy-obb-updates/releases/latest/download/SNOOPY-FUNCTION-16.3105",
+    "function17": "https://github.com/guimodtv/snoopy-obb-updates/releases/latest/download/SNOOPY-FUNCTION-17.3105",
+    "function18": "https://github.com/guimodtv/snoopy-obb-updates/releases/latest/download/SNOOPY-FUNCTION-18.3105",
+    "function19": "https://github.com/guimodtv/snoopy-obb-updates/releases/latest/download/SNOOPY-FUNCTION-19.3105",
+    "function20": "https://github.com/guimodtv/snoopy-obb-updates/releases/latest/download/SNOOPY-FUNCTION-20.3105"
   },
   "zip_url": "https://github.com/guimodtv/snoopy-obb-updates/releases/latest/download/SNOOPY-OBB-transferencia-latest.zip",
-  "ipa_url": "https://github.com/guimodtv/snoopy-obb-updates/releases/latest/download/SNOOPY-OBB-latest.ipa"
+  "ipa_url": "https://github.com/guimodtv/snoopy-obb-updates/releases/latest/download/SNOOPY-OBB-1.1.4-build-14-unsigned.ipa"
 }
