@@ -9,9 +9,11 @@ Este repositório é **público**. O app iOS consulta [`config.json`](config.jso
 3. Salve com **Commit changes** na branch `main`.
 4. Na próxima abertura do painel com internet, o app baixa a configuração; sem internet, usa a última versão salva.
 
-Os quatro estados começam desligados. Para habilitar o botão do pacote `.3105`, altere somente `functions.function1` para `true`. O botão baixa e importa o pacote para a biblioteca do app; ele **não aplica o patch automaticamente**. Sem uma nova IPA, mudanças no JSON não adicionam recursos nativos.
+Na configuração publicada atual, `function1` está ligada para liberar o botão do `.3105`; `function2`, `function3` e `function4` continuam desligadas. O botão baixa e importa o pacote para a biblioteca do app; ele **não aplica o patch automaticamente**. Sem uma nova IPA, mudanças no JSON não adicionam recursos nativos.
 
 Para uma mudança só nos estados, mantenha `version` e `build_number` como estão. Se aumentar `build_number`, o app entenderá que existe uma IPA mais nova e tentará baixá-la.
+
+## Publicar uma nova versão do app
 
 ## Publicar uma nova versão do app
 
