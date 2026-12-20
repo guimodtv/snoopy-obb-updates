@@ -1,41 +1,40 @@
-# SNOOPY OBB — distribuição pública de atualização
+# SNOOPY OBB — distribuição pública
 
-Este repositório é **público**. O app iOS consulta [`config.json`](config.json) ao abrir o painel e guarda a última configuração válida no aparelho para uso offline.
+Este repositório hospeda a configuração e os pacotes públicos do SNOOPY OBB. A versão iOS 1.1.4 (build 13) baixa o pacote disponível da Função 1 ao abrir o painel, mas não aplica o patch durante o download.
 
-## Alterar os estados das funções (sem gerar IPA)
+## Como funciona a versão 1.1.4
 
-1. Abra `config.json` no GitHub e toque em **Edit**.
-2. Altere `false` para `true` (ligado) ou `true` para `false` (desligado) em `functions.function1` a `function4`.
-3. Salve com **Commit changes** na branch `main`.
-4. Na próxima abertura do painel com internet, o app baixa a configuração; sem internet, usa a última versão salva.
+- O app consulta `config.json` ao abrir e conserva a última configuração válida para uso offline.
+- A Função 1 baixa e importa o `.3105` para a biblioteca do app. O usuário precisa ligar o switch para aplicar o patch.
+- Ao desligar o switch, o app restaura os arquivos originais. Se detectar alterações nos arquivos-alvo, pede confirmação antes da restauração.
+- As Funções 2, 3 e 4 continuam indisponíveis até que seus pacotes sejam fornecidos e integrados.
+- O app não baixa IPA nem ZIP de código-fonte. Para instalar uma versão nova, baixe a IPA manualmente na página de Releases e use o mesmo método de sideload/assinatura usado na instalação original.
 
-Na configuração publicada atual, `function1` está ligada para liberar o botão do `.3105`; `function2`, `function3` e `function4` continuam desligadas. O botão baixa e importa o pacote para a biblioteca do app; ele **não aplica o patch automaticamente**. Sem uma nova IPA, mudanças no JSON não adicionam recursos nativos.
+## Configuração do pacote
 
-Para uma mudança só nos estados, mantenha `version` e `build_number` como estão. Se aumentar `build_number`, o app entenderá que existe uma IPA mais nova e tentará baixá-la.
+A versão 1.1.4 lê `schema_version` e `function_package_urls`. Os estados remotos `functions`, os metadados `version` e `build_number`, e os endereços antigos `ipa_url` e `zip_url` não controlam os switches nem iniciam downloads de IPA ou ZIP nesta versão.
 
-## Publicar uma nova versão do app
+Para atualizar o pacote da Função 1 sem gerar outra IPA:
 
-## Publicar uma nova versão do app
+1. Publique o pacote `.3105` em uma nova release do GitHub com o nome `HSPEITOSNOOPYOBB.3105`.
+2. Mantenha em `config.json` a URL estável `https://github.com/guimodtv/snoopy-obb-updates/releases/latest/download/HSPEITOSNOOPYOBB.3105` em `function_package_urls.function1`.
+3. Na próxima abertura com internet, o app baixa e importa o pacote; a aplicação continua dependendo do switch local.
 
-Alterações de código Swift ou de lógica nativa exigem uma nova IPA; o iOS não permite que o app substitua seu próprio código por um ZIP recebido da internet. Para uma versão nova:
+O importador atual aceita atualização do mesmo pacote quando o UUID permanece igual. Um pacote com UUID diferente é tratado como conflito e não substitui automaticamente o pacote existente.
 
-1. Gere uma nova IPA e incremente o número de build do app.
-2. Crie uma Release no GitHub e anexe a IPA com o nome estável `SNOOPY-OBB-latest.ipa`, a transferência atualizada como `SNOOPY-OBB-transferencia-latest.zip` e o arquivo `HSPEITOSNOOPYOBB.3105`.
-3. Atualize `version` e `build_number` em `config.json` e faça commit em `main`.
-4. O app detecta o build maior, baixa a IPA para os arquivos do app e oferece o compartilhamento. A instalação continua manual, pelo mesmo método de sideload/assinatura usado para instalar o app.
+O formato usado pelo app é:
 
-Depois que essa IPA estiver instalada, substituir o asset `HSPEITOSNOOPYOBB.3105` por outro pacote com o mesmo nome e manter `function_package_urls.function1` permite atualizar o pacote sem gerar outra IPA. A importação é manual pelo botão; o conteúdo continua sem aplicação automática.
+```json
+{
+  "schema_version": 1,
+  "function_package_urls": {
+    "function1": "https://github.com/guimodtv/snoopy-obb-updates/releases/latest/download/HSPEITOSNOOPYOBB.3105"
+  }
+}
+```
 
-O ZIP é um pacote de fonte/transferência para download humano; o app **não executa nem aplica** o código Swift dele.
+## IPA e instalação manual
 
-## Formato atual do JSON
+A [release SNOOPY OBB 1.1.4 (build 13)](https://github.com/guimodtv/snoopy-obb-updates/releases/tag/v1.1.4) contém a IPA unsigned. Como ela não inclui assinatura nem perfil de provisionamento, a instalação exige um método de sideload/assinatura compatível com o aparelho. O app não instala a IPA por conta própria.
 
-- `schema_version`: versão do formato do JSON (não é a versão do app).
-- `version`: versão visível do app.
-- `build_number`: comparado com `CFBundleVersion` instalado.
-- `functions.function1` a `function4`: `true` ou `false`.
-- `function_package_urls.function1`: URL pública do pacote `.3105` da Função 1.
-- `zip_url`: link da última transferência de fonte.
-- `ipa_url`: link da última IPA.
-
-A Release correspondente a este config deve identificar a IPA como app `1.1.3`, build `12`. A IPA é unsigned; para instalá-la, é necessário o método de assinatura/sideload compatível com a instalação original. Como todo conteúdo deste repositório é público, não coloque chaves, certificados nem credenciais aqui.
+Não publique chaves, certificados ou credenciais neste repositório público.
