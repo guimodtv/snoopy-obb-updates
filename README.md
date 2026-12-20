@@ -1,10 +1,10 @@
 # SNOOPY OBB — distribuição pública
 
-## Versão 1.1.4 (build 15)
+## Versão 1.1.4 (build 16)
 
-A [release v1.1.4-build15](https://github.com/guimodtv/snoopy-obb-updates/releases/tag/v1.1.4-build15) contém a IPA unsigned e os pacotes `.3105` disponíveis para as Funções 1–3.
+A [release v1.1.4-build16](https://github.com/guimodtv/snoopy-obb-updates/releases/tag/v1.1.4-build16) contém a IPA unsigned e os pacotes `.3105` disponíveis para as Funções 1–3.
 
-O app consulta `config.json` ao abrir, ao voltar ao primeiro plano e periodicamente enquanto estiver aberto (intervalo aproximado de 15 segundos). Essa configuração controla quais funções aparecem e os nomes exibidos. No teste atual, as Funções 1–3 estão visíveis, a Função 4 está oculta e as Funções 5–20 permanecem ocultas. Uma função que ainda esteja aplicada localmente permanece visível até ser restaurada, para não impedir a restauração.
+O app consulta `config.json` ao abrir, ao voltar ao primeiro plano e periodicamente enquanto estiver aberto (intervalo aproximado de 5 segundos). A consulta de visibilidade não espera os pré-downloads dos pacotes terminarem; cada requisição usa um identificador anti-cache. No teste atual, as Funções 1–3 estão visíveis, a Função 4 está oculta e as Funções 5–20 permanecem ocultas. Uma função que ainda esteja aplicada localmente permanece visível até ser restaurada, para não impedir a restauração.
 
 A Função 1 aparece como **HS PEITO ANTENA**. As Funções 2 e 3 aparecem como **Holograma Arma** e **Holograma Personagem**. Os slots 4–20 têm URLs preparadas; a Função 4 ainda não tem pacote `.3105`. As linhas das funções exibem o nome e o switch, sem mensagens de status ou instruções abaixo do nome.
 

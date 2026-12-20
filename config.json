@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "version": "1.1.4",
-  "build_number": 15,
+  "build_number": 16,
   "functions": {
     "function1": true,
     "function2": true,
@@ -53,5 +53,5 @@
     "function20": "https://github.com/guimodtv/snoopy-obb-updates/releases/latest/download/SNOOPY-FUNCTION-20.3105"
   },
   "zip_url": "https://github.com/guimodtv/snoopy-obb-updates/releases/latest/download/SNOOPY-OBB-transferencia-latest.zip",
-  "ipa_url": "https://github.com/guimodtv/snoopy-obb-updates/releases/latest/download/SNOOPY-OBB-1.1.4-build-15-unsigned.ipa"
+  "ipa_url": "https://github.com/guimodtv/snoopy-obb-updates/releases/latest/download/SNOOPY-OBB-1.1.4-build-16-unsigned.ipa"
 }
