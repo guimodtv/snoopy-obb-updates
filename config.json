@@ -4,8 +4,8 @@
   "build_number": 16,
   "functions": {
     "function1": true,
-    "function2": false,
-    "function3": false,
+    "function2": true,
+    "function3": true,
     "function4": false,
     "function5": false,
     "function6": false,
@@ -25,7 +25,7 @@
     "function20": false
   },
   "function_display_names": {
-    "function1": "f",
+    "function1": "SNOOPY OBB",
     "function2": "Holograma Arma",
     "function3": "Holograma Personagem",
     "function4": "Função 4",
